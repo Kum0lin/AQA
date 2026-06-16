@@ -1,0 +1,23 @@
+{
+  "name": "aqa",
+  "version": "1.0.0",
+  "description": "Learning Playwright",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kum0lin/AQA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Kum0lin/AQA/issues"
+  },
+  "homepage": "https://github.com/Kum0lin/AQA#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^25.9.3"
+  }
+}
